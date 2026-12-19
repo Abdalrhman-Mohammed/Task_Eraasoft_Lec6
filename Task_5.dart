@@ -4,7 +4,7 @@ void main() {
   // List<int> numbers = [20, 30, 50, 60];
   List<int> numbers = [];
 
-  print('Invalid input! Please enter a valid number or "done".');
+  print('Enter number  (type "done" as number to finish):');
   while (true) {
     stdout.write('Enter number : ');
     String? input = stdin.readLineSync();
