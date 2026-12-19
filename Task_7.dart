@@ -1,17 +1,3 @@
-class Product {
-  String name;
-  double price;
-  int quantity;
-  String category;
-
-  Product({
-    required this.name,
-    required this.price,
-    required this.quantity,
-    this.category = 'General',
-  });
-}
-
 void main() {
   Product p1 = Product(
     name: 'Laptop',
@@ -19,11 +5,7 @@ void main() {
     quantity: 5,
     category: 'Electronics',
   );
-  Product p2 = Product(
-    name: 'Notebook',
-    price: 35,
-    quantity: 100,
-  ); // هياخد General تلقائي
+  Product p2 = Product(name: 'Notebook', price: 35, quantity: 100);
   Product p3 = Product(
     name: 'Coffee Mug',
     price: 120,
@@ -40,4 +22,18 @@ void main() {
   print(
     'Product 3: ${p3.name} | Price: ${p3.price} | Qty: ${p3.quantity} | Category: ${p3.category}',
   );
+}
+
+class Product {
+  String name;
+  double price;
+  int quantity;
+  String category;
+
+  Product({
+    required this.name,
+    required this.price,
+    required this.quantity,
+    this.category = 'General',
+  });
 }
