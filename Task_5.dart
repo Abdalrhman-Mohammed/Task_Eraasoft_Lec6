@@ -34,10 +34,10 @@ int doubleNumber(int number) {
 
 int squareNumber(int number) => number * number;
 
-List<int> processNumbers(List<int> numbers, int Function(int) opre) {
+List<int> processNumbers(List<int> numbers, int Function(int) action) {
   List<int> result = [];
   for (final number in numbers) {
-    result.add(opre(number));
+    result.add(action(number));
   }
   return result;
 }
