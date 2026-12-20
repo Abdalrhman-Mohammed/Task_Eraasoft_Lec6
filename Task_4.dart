@@ -28,7 +28,7 @@ void main() {
 }
 
 double calculateAverage(List<double> marks) {
-  if (marks.isEmpty) {
+  if (marks.isEmpty && marks < 0 && marks > 100) {
     return 0.0;
   }
   double sum = 0;
@@ -39,7 +39,7 @@ double calculateAverage(List<double> marks) {
 }
 
 double getHighestMark(List<double> marks) {
-  if (marks.isEmpty) {
+  if (marks.isEmpty && marks < 0 && marks > 100) {
     return 0.0;
   }
   double Highest = marks[0];
@@ -50,7 +50,7 @@ double getHighestMark(List<double> marks) {
 }
 
 double getLowestMark(List<double> marks) {
-  if (marks.isEmpty) {
+  if (marks.isEmpty && marks < 0 && marks > 100) {
     return 0.0;
   }
   double Lowest = marks[0];
@@ -61,7 +61,7 @@ double getLowestMark(List<double> marks) {
 }
 
 int countPassedStudents(List<double> marks, {double passMark = 50}) {
-  if (marks.isEmpty) {
+  if (marks.isEmpty && marks < 0 && marks > 100) {
     return 0;
   }
   int count = 0;
