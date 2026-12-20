@@ -22,6 +22,9 @@ void main() {
   print('Passed (>= 50): ${countPassedStudents(marks)}');
   List<double> emptyMarks = [];
   print('Empty List Average: ${calculateAverage(emptyMarks)}');
+  print('Highest: ${getHighestMark(emptyMarks)}');
+  print('Lowest: ${getLowestMark(emptyMarks)}');
+  print('Passed (>= 50): ${countPassedStudents(emptyMarks)}');
 }
 
 double calculateAverage(List<double> marks) {
