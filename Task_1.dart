@@ -9,6 +9,7 @@ void main() {
 
   if (name != null && age != null && name.isNotEmpty) {
     printWelcome(name, age);
+    print('Is adult? ${isAdult(age)}');
   } else {
     print('Please enter a valid name and age.');
   }
@@ -16,7 +17,7 @@ void main() {
 
 void printWelcome(String name, int age) {
   print('Welcome, $name! You are $age years old.');
-  print('Is adult? ${isAdult(age)}');
+
 }
 
 bool isAdult(int age) {
